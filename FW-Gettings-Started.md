@@ -8,3 +8,6 @@ As a newbie, you don't how to start the game. This story will help you tackle yo
 4. Players must have a tool to start playing. An Axe and a fishing rod are recommended. Buy your tools at Farmersworld Collection
 5. Access Farmers World to play.
 6. Learn more instructions at [Tutorial for new members](https://youtube.com/playlist?list=PLNSJYfjMr0_SdDg3od20Bf--K2xsAmfV5).
+
+Video tutorial
+https://www.youtube.com/watch?v=lylsvvyJJgw
