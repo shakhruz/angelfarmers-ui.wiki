@@ -5,12 +5,17 @@ https://docs.google.com/spreadsheets/d/1teQhg5ngaBJnIxLN45jP-OfcVFlduNTPH6RVw3QT
 ## Инструменты добычи дерева:
 
 ### Chainsaw
+
 ### Saw
-### Axe
+
+
 <img src="https://user-images.githubusercontent.com/6615/156429516-f632791c-6fee-4605-a7d6-1cb2d3de9bff.png" width="100" align="left">
+### Axe
 
 ### Stone Axe
+
 ### Ancient Stone Axe
+
 
 ## Добыча еды:
 ### Fishing Boat
