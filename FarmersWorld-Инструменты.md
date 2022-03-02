@@ -1,6 +1,4 @@
-Таблица с расчетами окупаемости всех инструментов в формате Google Sheets - 
-https://docs.google.com/spreadsheets/d/1teQhg5ngaBJnIxLN45jP-OfcVFlduNTPH6RVw3QT-tc/edit?usp=sharing
-Если хотите изменять - создайте копию таблицы.
+[Таблица с расчетами окупаемости](https://docs.google.com/spreadsheets/d/1teQhg5ngaBJnIxLN45jP-OfcVFlduNTPH6RVw3QT-tc/edit?usp=sharing) всех инструментов в формате Google Sheets.
 
 ## Инструменты добычи дерева:
 
