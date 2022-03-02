@@ -46,5 +46,31 @@ Note: When farmers don’t want to keep their Animals, they can take them out of
 **D. Breeding**
 
 Farmers can now combine 1 Bull and 1 Dairy Cow to give birth Baby Calves.
+
 This process takes a certain amount of corn and time.
+
+
+![1*4j7xtwcCh9kTXnS39AgIAg](https://user-images.githubusercontent.com/6615/156451893-fd648efe-3df6-4267-bb68-840643c41d90.jpeg)
+
+**E. Other uses of products from farming/breeding**
+
+Besides using milk to raise a baby calf, barleys to raise a calf, bull, dairy cow or chick, chicken. These products are also used for other purposes:
+
+1. Rewards exchange: By exchanging milk, barleys, and corns, or chicken eggs, the player will receive resource.
+
+2. Materials for the future: these farming/breeding products, in the next update, will be used as raw materials to made food for Pets.
+
+**F. In-game market**
+
+To help farmers access this farming/breeding feature, we created an in-game market in this version. Here we have:
+
+- Baby calf.
+
+- Chicken Egg.
+
+- Barley Seed/ Corn Seed.
+
+original article:
+https://farmersworld.medium.com/crops-farm-animals-overview-b187dd0bf5eb
+
 
