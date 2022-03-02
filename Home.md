@@ -22,7 +22,7 @@ https://fw.angelfarmers.com - официальная версия для уча�
 Сервер на Дискорд - https://discord.gg/xd8YZQbu
 
 ----
-Как начать использовать F12+. Краткая инструкция:
+### Краткая инструкция. Как начать использовать F12+
 
 1. Создать кошелек в Wax Cloud Wallet - https://wallet.wax.io
 2. Войти в игру FarmersWorld - https://play.farmersworld.io
