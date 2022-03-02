@@ -1,0 +1,1 @@
+[Таблица с расчетами окупаемости](https://docs.google.com/spreadsheets/d/1teQhg5ngaBJnIxLN45jP-OfcVFlduNTPH6RVw3QT-tc/edit?usp=sharing) всех инструментов в формате Google Sheets.
