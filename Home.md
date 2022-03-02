@@ -1,6 +1,6 @@
 ![Angel Farmer Logo150x150](https://user-images.githubusercontent.com/6615/156414789-076d2ecc-2952-4524-8bd5-6d280f05b64f.png)
 
-Добро пожаловать в документацию по F12+ и игре FarmersWorld.io!
+Добро пожаловать в документацию по F12+ и игре [FarmersWorld.io](https://farmersworld.io)!
 
 F12+ - дапп, веб-приложение с открытыми исходными кодами для помощи игрокам FarmersWorld.io в фарминге ресурсов и торговле на Атомик и Алькор рынках.
 
