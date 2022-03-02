@@ -7,7 +7,7 @@ Chainsaw
 Saw
 Axe
 
-<img src="https://user-images.githubusercontent.com/6615/156429516-f632791c-6fee-4605-a7d6-1cb2d3de9bff.png" height="100" width="100" align="left>
+<img src="https://user-images.githubusercontent.com/6615/156429516-f632791c-6fee-4605-a7d6-1cb2d3de9bff.png" height="100" width="100" align="left">
 
 Stone Axe
 Ancient Stone Axe
